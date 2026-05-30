@@ -1,0 +1,14 @@
+{
+  "name": "DEU Bank",
+  "short_name": "DEU Bank",
+  "description": "Banking for a Better Tomorrow",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a5c2e",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/logo.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/vite.svg", "sizes": "32x32", "type": "image/svg+xml" }
+  ]
+}

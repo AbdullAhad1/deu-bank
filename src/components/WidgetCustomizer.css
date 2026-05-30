@@ -1,0 +1,142 @@
+.customizer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 10000;
+  backdrop-filter: blur(4px);
+  animation: fadeIn 0.2s ease-out;
+}
+
+.customizer-panel {
+  background: var(--bg-white);
+  width: 360px;
+  height: 100vh;
+  padding: 24px;
+  overflow-y: auto;
+  animation: slideInRight 0.3s ease-out;
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.customizer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.customizer-header h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.customizer-close {
+  background: none;
+  border: none;
+  color: var(--text-light);
+  cursor: pointer;
+  padding: 4px;
+}
+
+.customizer-desc {
+  font-size: 13px;
+  color: var(--text-gray);
+  margin-bottom: 20px;
+}
+
+.customizer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.customizer-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1.5px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--bg-white);
+  cursor: grab;
+  transition: all 0.2s;
+}
+
+.customizer-item:active {
+  cursor: grabbing;
+}
+
+.customizer-item.dragging {
+  opacity: 0.5;
+  border-color: var(--primary-green);
+  background: #f0fdf4;
+}
+
+.customizer-item.hidden-widget {
+  opacity: 0.5;
+}
+
+.ci-grip {
+  color: var(--text-light);
+  cursor: grab;
+}
+
+.ci-name {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.ci-toggle {
+  background: none;
+  border: none;
+  color: var(--text-light);
+  cursor: pointer;
+  padding: 4px;
+}
+
+.ci-toggle:hover {
+  color: var(--primary-green);
+}
+
+.customizer-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.customizer-reset {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background: var(--bg-light);
+  color: var(--text-gray);
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.customizer-save {
+  flex: 1;
+  padding: 10px 16px;
+  background: var(--primary-green);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
